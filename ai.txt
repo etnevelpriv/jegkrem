@@ -1,0 +1,48 @@
+User: export enum Fagylaltfajta {
+    Vanilia = 'Vanilia',
+    Csokolade = 'Csokolade',
+    Pisztacia = 'Pisztacia'
+};
+
+export interface Jegkrem {
+    fajta: Fagylaltfajta;
+    ar: number;
+    mennyiseg: number;
+};
+
+Keszits egy JSON fajlt az inteface alapjan. Helyezd el a root mappaban
+
+GitHub Copilot: A kérésed alapján létrehozok egy JSON fájlt a `Jegkrem` interfész mezőivel, és a projekt gyökerébe teszem. Most elkészítem a fájlt egy érvényes minta adattal.
+
+Created [](file:///home/levente/Documents/Suli/jegkrem/jegkrem.json)
+
+Elkészült a JSON fájl a root mappában: jegkrem.json
+
+Tartalma a `Jegkrem` interfész alapján:
+- `fajta`: enum érték (pl. `Vanilia`)
+- `ar`: szám
+- `mennyiseg`: szám
+
+Ha szeretnéd, készítek egy tömbös verziót is több jégkrémmel (pl. [ { ... }, { ... } ]).
+
+Made changes.
+
+User: 100 adat legyen benne
+
+GitHub Copilot: Frissítem a jegkrem.json fájlt úgy, hogy egy 100 elemes JSON tömb legyen benne a `Jegkrem` struktúrával. Most lecserélem a teljes tartalmat.
+
+Generating patch (111 lines) in [](file:///home/levente/Documents/Suli/jegkrem/jegkrem.json)
+
+
+```
+
+```
+Ellenőrzöm, hogy pontosan 100 elem került-e a fájlba, így biztosan megfelel a kérésednek.
+
+Ran terminal command:  jq length jegkrem.json
+
+Frissítettem a fájlt, most 100 darab adat szerepel benne tömbként: jegkrem.json
+
+Ha szeretnéd, a következő lépésben át tudom alakítani úgy is, hogy ezek az adatok véletlenszerűek legyenek (ár/mennyiség), vagy hogy külön jegkremek.json fájlba kerüljenek.
+
+Made changes.
